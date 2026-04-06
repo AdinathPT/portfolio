@@ -1,0 +1,42 @@
+[
+  {
+    "role": "FOUNDING ENGINEER",
+    "company": "GRAB YOUR SEATS",
+    "date": "AUG 2025 - PRESENT",
+    "type": "HYBRID",
+    "details": [
+      {
+        "label": "BACKEND",
+        "desc": "Built scalable services using Node.js/Firebase, handling 10K+ daily API requests with 99.9% uptime."
+      },
+      {
+        "label": "PERFORMANCE",
+        "desc": "Optimized DB queries & indexing, reducing average API latency by 35%."
+      },
+      {
+        "label": "DELIVERY",
+        "desc": "Shipped MVP end-to-end in 8 weeks, onboarding 1,200+ active users."
+      }
+    ]
+  },
+  {
+    "role": "FOUNDING ENGINEER INTERN",
+    "company": "HACKBASE",
+    "date": "SEP 2025 - NOV 2025",
+    "type": "REMOTE",
+    "details": [
+      {
+        "label": "FRONTEND",
+        "desc": "Built responsive UI with React/Tailwind, boosting retention by 42%."
+      },
+      {
+        "label": "SECURITY",
+        "desc": "Implemented RBAC auth, eliminating 100% of unauthorized access incidents."
+      },
+      {
+        "label": "VELOCITY",
+        "desc": "Shipped 15+ features, reducing dev cycle time by 30%."
+      }
+    ]
+  }
+]

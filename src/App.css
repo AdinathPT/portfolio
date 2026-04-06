@@ -1,0 +1,330 @@
+@import url("https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600;700&display=swap");
+:root {
+  scroll-behavior: smooth;
+}
+/* index.css */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #00ff41;
+  border-radius: 5px;
+  box-shadow: 0 0 10px #00ff41, inset 0 0 5px #00ff41;
+  border: 2px solid #050505;
+}
+
+/* Particle styling */
+.scroll-particle {
+  position: fixed;
+  right: 0;
+  width: 2px;
+  height: 6px; /* Vertical line to match your 'Matrix' font */
+  background: #00ff41;
+  box-shadow: 0 0 8px #00ff41;
+  pointer-events: none;
+  z-index: 9999;
+  animation: particle-fade 0.8s ease-out forwards;
+}
+
+@keyframes particle-fade {
+  0% { opacity: 1; transform: translateY(0) scaleY(1); }
+  100% { opacity: 0; transform: translateY(-20px) scaleY(0.1); }
+}
+.crt-effect::before {
+  content: " ";
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%),
+    linear-gradient(
+      90deg,
+      rgba(255, 0, 0, 0.06),
+      rgba(0, 255, 0, 0.02),
+      rgba(0, 0, 255, 0.06)
+    );
+  z-index: 50;
+  background-size: 100% 2px, 3px 100%;
+  pointer-events: none;
+}
+
+.crt-effect::after {
+  content: " ";
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  background: radial-gradient(
+    circle,
+    rgba(0, 0, 0, 0) 50%,
+    rgba(0, 0, 0, 0.4) 100%
+  );
+  pointer-events: none;
+  z-index: 50;
+}
+
+.pixel-card {
+  background: #0a0a0a;
+  border: 1px solid #333;
+  position: relative;
+  box-shadow: 4px 4px 0px 0px #222;
+}
+
+.pixel-card:hover {
+  border-color: #4ade80;
+  box-shadow: 6px 6px 0px 0px #4ade80;
+}
+
+.pixel-icon {
+  shape-rendering: crispEdges;
+  stroke-width: 3px;
+}
+
+/* Glitch Animation for Name */
+@keyframes glitch-anim-1 {
+  0% {
+    clip-path: inset(20% 0 80% 0);
+    transform: translate(-3px, 1px);
+  }
+  10% {
+    clip-path: inset(60% 0 10% 0);
+    transform: translate(3px, -1px);
+  }
+  20% {
+    clip-path: inset(40% 0 50% 0);
+    transform: translate(-3px, 3px);
+  }
+  30% {
+    clip-path: inset(80% 0 5% 0);
+    transform: translate(3px, -3px);
+  }
+  40% {
+    clip-path: inset(10% 0 60% 0);
+    transform: translate(-2px, 2px);
+  }
+  50% {
+    clip-path: inset(30% 0 40% 0);
+    transform: translate(2px, -2px);
+  }
+  60% {
+    clip-path: inset(70% 0 20% 0);
+    transform: translate(-3px, 1px);
+  }
+  70% {
+    clip-path: inset(15% 0 80% 0);
+    transform: translate(3px, -1px);
+  }
+  80% {
+    clip-path: inset(50% 0 10% 0);
+    transform: translate(-2px, 2px);
+  }
+  90% {
+    clip-path: inset(5% 0 90% 0);
+    transform: translate(2px, -2px);
+  }
+  100% {
+    clip-path: inset(30% 0 40% 0);
+    transform: translate(1px, -1px);
+  }
+}
+
+@keyframes glitch-anim-2 {
+  0% {
+    clip-path: inset(10% 0 60% 0);
+    transform: translate(3px, -1px);
+  }
+  10% {
+    clip-path: inset(80% 0 5% 0);
+    transform: translate(-3px, 3px);
+  }
+  20% {
+    clip-path: inset(30% 0 40% 0);
+    transform: translate(3px, -3px);
+  }
+  30% {
+    clip-path: inset(10% 0 80% 0);
+    transform: translate(-2px, 2px);
+  }
+  40% {
+    clip-path: inset(50% 0 30% 0);
+    transform: translate(2px, -2px);
+  }
+  50% {
+    clip-path: inset(20% 0 70% 0);
+    transform: translate(-3px, 1px);
+  }
+  60% {
+    clip-path: inset(60% 0 10% 0);
+    transform: translate(3px, -1px);
+  }
+  70% {
+    clip-path: inset(40% 0 50% 0);
+    transform: translate(-2px, 2px);
+  }
+  80% {
+    clip-path: inset(80% 0 5% 0);
+    transform: translate(2px, -2px);
+  }
+  90% {
+    clip-path: inset(15% 0 60% 0);
+    transform: translate(-1px, 1px);
+  }
+  100% {
+    clip-path: inset(20% 0 70% 0);
+    transform: translate(-3px, 1px);
+  }
+}
+
+.glitch-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.glitch-wrapper::before,
+.glitch-wrapper::after {
+  content: attr(data-text);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.9;
+}
+
+.glitch-wrapper::before {
+  color: #ff00ff;
+  z-index: -1;
+  animation: glitch-anim-1 2s infinite linear alternate-reverse;
+  text-shadow: 2px 0 #00ffff;
+}
+
+.glitch-wrapper::after {
+  color: #00ffff;
+  z-index: -2;
+  animation: glitch-anim-2 2.5s infinite linear alternate-reverse;
+  text-shadow: -2px 0 #ff00ff;
+}
+
+@keyframes pixelBurst {
+  0% {
+    transform: translate(0, 0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(
+        calc(cos(var(--angle)) * 80px),
+        calc(sin(var(--angle)) * 80px)
+      )
+      scale(0);
+    opacity: 0;
+  }
+}
+
+@keyframes expandPixelRing {
+  0% {
+    width: 0;
+    height: 0;
+    opacity: 1;
+    border-width: 4px;
+  }
+  25% {
+    width: 20px;
+    height: 20px;
+    opacity: 1;
+    border-width: 4px;
+  }
+  50% {
+    width: 40px;
+    height: 40px;
+    opacity: 1;
+    border-width: 2px;
+  }
+  100% {
+    width: 80px;
+    height: 80px;
+    opacity: 0;
+    border-width: 0px;
+  }
+}
+
+@keyframes expandSquare {
+  0% {
+    width: 0;
+    height: 0;
+    opacity: 0.8;
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  100% {
+    width: 100px;
+    height: 100px;
+    opacity: 0;
+    transform: translate(-50%, -50%) rotate(45deg);
+  }
+}
+
+@keyframes crosshairExpand {
+  0% {
+    width: 0%;
+    opacity: 1;
+  }
+  100% {
+    width: 100%;
+    opacity: 0;
+  }
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes spin-reverse-slow {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+@keyframes bounce-slow {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+.animate-spin-slow {
+  animation: spin-slow 20s linear infinite;
+}
+.animate-spin-reverse-slow {
+  animation: spin-reverse-slow 25s linear infinite;
+}
+.animate-bounce-slow {
+  animation: bounce-slow 6s ease-in-out infinite;
+}
+
+@keyframes progress-scan {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 20px 20px;
+  }
+}
+.animate-progress-scan {
+  animation: progress-scan 1s linear infinite;
+}

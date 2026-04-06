@@ -1,0 +1,39 @@
+[
+  {
+    "name": "VRIKSHA_AI",
+    "desc": "NO-CODE LLM ORCHESTRATION PLATFORM",
+    "stats": "20+ PIPELINES | 60% FASTER SETUP",
+    "icon": "Terminal",
+    "link": "https://github.com/adinath-codes/Vriksha-AI",
+    "details": [
+      "Enabled fine-tuning & evaluation of AI models with visual workflows.",
+      "Supported 20+ pipelines (SFT, RLHF) & reduced setup time by 60%.",
+      "Visual workflow builder for custom model orchestration."
+    ]
+  },
+  {
+    "name": "SIRAAL",
+    "desc": "AI BASED CAD GEN AND EDITOR",
+    "stats": "50+ MACHINES | 89% ACCURACY",
+    "icon": "Monitor",
+    "link": "https://github.com/adinath-codes/Siraal",
+
+    "details": [
+      "Read raw Bill of Materials (BOM) data and programmatically drive the CAD COM interface to generate batch geometry with 0% human transcription error.",
+      "Decouples 3D intelligence from heavy B-Rep files (STEP/IGES). Siraal compiles lightweight, mathematical executable algebraic blueprints (JSON) that guarantee deterministic, crash-free CAD generation.",
+      "Real-time cost estimation with AI based tips to reduce cost and CO2 footprint analysis"
+    ]
+  },
+  {
+    "name": "CHAMELEON_AI",
+    "desc": "Next gen of Music Ads",
+    "stats": "95% ACCURATE CLONING",
+    "icon": "Mic",
+    "link": "https://github.com/adinath-codes/ChameleonAi-Dev",
+    "details": [
+      "Analyzes the currently playing song using Demucs and automatically generates an ad that perfectly matches the track's BPM, musical key, and mood.",
+      "Injects real-time environmental data (listener's city, weather, and time of day) directly into the generated lyrics for hyper-personalized messaging.",
+      "Utilizes Retrieval-based Voice Conversion (RVC) to clone the artist's or podcast host's voice, making the ad sound like a natural continuation of the audio stream."
+    ]
+  }
+]

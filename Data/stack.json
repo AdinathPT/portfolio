@@ -1,0 +1,10 @@
+[
+  { "name": "REACT", "level": 95 },
+  { "name": "NODE.JS", "level": 90 },
+  { "name": "JAVA", "level": 85 },
+  { "name": "SPRING BOOT", "level": 82 },
+  { "name": "FASTAPI", "level": 92 },
+  { "name": "PYTHON", "level": 96 },
+  { "name": "DATABASE", "level": 85 },
+  { "name": "SYSTEM DESIGN", "level": 75 }
+]
