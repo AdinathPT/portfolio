@@ -18,7 +18,7 @@
 </div>
 
 ---
-LIVE SITE: https://www.adinath.tech/ | | https://portfolio-beta-rouge-57.vercel.app/
+LIVE SITE: [https://portfolio-beta-rouge-57.vercel.app/](https://portfolio-drab-three-xgcub9v3gv.vercel.app/)
 
 https://github.com/user-attachments/assets/292571cf-565f-4af8-9065-513946ae1de1
 
